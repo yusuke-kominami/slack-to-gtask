@@ -1,0 +1,12 @@
+{
+  "name": "slack-to-gtask",
+  "version": "1.0.0",
+  "description": "SlackメッセージをGoogle Tasksに登録するCloud Run function",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "googleapis": "^144.0.0"
+  }
+}
